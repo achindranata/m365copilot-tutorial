@@ -5689,6 +5689,57 @@ table.cmptable.sia-eq td:first-child{white-space:normal}
 .bp-host .dg-out{--dg-c:#B0279F;--dg-t:#fbeef8}
 .bp-host .dg-usr{--dg-c:#56607a;--dg-t:#f1f2f6}
 
+/* ===== 6.4 behind the front door (.pf-host, diagram-skill style) ===== */
+.pf-lead{margin-top:18px}
+.pf-host{margin:10px 0 6px}
+.pf-host .dg-node{display:flex;flex-direction:column;justify-content:flex-start;gap:5px;padding:12px 14px;text-decoration:none;color:inherit}
+.pf-host .dg-node .dg-nt{color:var(--dg-c)}
+.pf-host .pf-cp{align-items:center;justify-content:center;text-align:center;gap:3px;cursor:pointer;box-shadow:0 0 0 5px rgba(122,79,209,.12)}
+.pf-host .pf-cp:hover,.pf-host .pf-cp:focus-visible{box-shadow:0 0 0 6px rgba(122,79,209,.25)}
+.pf-host .pf-iq{justify-content:center}
+.pf-host .pf-d{font-size:12.5px;line-height:1.4;color:var(--dg-ink,#1f2333)}
+.pf-host .pf-ics{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.pf-host .pf-chips{display:flex;flex-wrap:wrap;gap:4px;margin-top:2px}
+.pf-host .pf-chip{padding:2px 8px;border-radius:999px;background:#fff;border:1px solid var(--dg-c);color:var(--dg-c);font-size:10.5px;font-weight:600;white-space:nowrap}
+.pf-host .pf-i{flex:none;color:var(--dg-muted)}
+.pf-host .dg-nh .pf-i{color:var(--dg-c)}
+.pf-host .pf-base{background:#f6f7fb}
+.pf-host .dg-seg.dg-h.pf-l{animation-direction:reverse}
+@container (max-width:939.98px){.pf-host .dg-frame{zoom:1.0000}}
+@container (max-width:919.98px){.pf-host .dg-frame{zoom:0.9787}}
+@container (max-width:899.98px){.pf-host .dg-frame{zoom:0.9574}}
+@container (max-width:879.98px){.pf-host .dg-frame{zoom:0.9362}}
+@container (max-width:859.98px){.pf-host .dg-frame{zoom:0.9149}}
+@container (max-width:839.98px){.pf-host .dg-frame{zoom:0.8936}}
+@container (max-width:819.98px){.pf-host .dg-frame{zoom:0.8723}}
+@container (max-width:799.98px){.pf-host .dg-frame{zoom:0.8511}}
+@container (max-width:779.98px){.pf-host .dg-frame{zoom:0.8298}}
+@container (max-width:759.98px){.pf-host .dg-frame{zoom:0.8085}}
+@container (max-width:739.98px){.pf-host .dg-frame{zoom:0.7872}}
+@container (max-width:719.98px){.pf-host .dg-frame{zoom:0.7660}}
+@container (max-width:699.98px){.pf-host .dg-frame{zoom:0.7447}}
+@container (max-width:679.98px){.pf-host .dg-frame{zoom:0.7234}}
+@container (max-width:659.98px){.pf-host .dg-frame{zoom:0.7021}}
+@container (max-width:639.98px){.pf-host .dg-frame{zoom:0.6809}}
+@container (max-width:619.98px){.pf-host .dg-frame{zoom:0.6596}}
+@container (max-width:599.98px){.pf-host .dg-frame{zoom:0.6383}}
+@container (max-width:579.98px){.pf-host .dg-frame{zoom:0.6170}}
+@container (max-width:559.98px){.pf-host .dg-frame{zoom:0.5957}}
+@container (max-width:539.98px){.pf-host .dg-frame{zoom:0.5745}}
+@container (max-width:519.98px){.pf-host .dg-frame{zoom:0.5532}}
+@container (max-width:499.98px){.pf-host .dg-frame{zoom:0.5319}}
+@container (max-width:479.98px){.pf-host .dg-frame{zoom:0.5106}}
+@container (max-width:459.98px){.pf-host .dg-frame{zoom:0.4894}}
+@container (max-width:439.98px){.pf-host .dg-frame{zoom:0.4681}}
+@container (max-width:419.98px){.pf-host .dg-frame{zoom:0.4468}}
+@container (max-width:399.98px){.pf-host .dg-frame{zoom:0.4255}}
+@container (max-width:379.98px){.pf-host .dg-frame{zoom:0.4043}}
+@container (max-width:359.98px){.pf-host .dg-frame{zoom:0.3830}}
+@container (max-width:339.98px){.pf-host .dg-frame{zoom:0.3617}}
+@container (max-width:319.98px){.pf-host .dg-frame{zoom:0.3404}}
+@container (max-width:299.98px){.pf-host .dg-frame{zoom:0.3191}}
+@media (prefers-reduced-motion:reduce){.pf-host .dg-seg{animation:none!important}}
+
 /* ---- side menu opens on the current module (no script): the menu scrolls to it on load,
    so moving between module pages keeps the selected module in view, like the single-file course ---- */
 #sidenav .sn-group.on{position:relative}
